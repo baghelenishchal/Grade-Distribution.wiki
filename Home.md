@@ -16,12 +16,12 @@ Assign grades to students on the basis of their mean score and store it in a new
 
 Grading:
 
-above 80 = A Grade 
-70 to 80 = B Grade 
-60 to 70 = C Grade 
-50 to 60 = D Grade 
-40 to 50 = E Grade 
-below 40 = F Grade ( means Fail ) 
+`above 80 = A Grade `
+`70 to 80 = B Grade `
+`60 to 70 = C Grade `
+`50 to 60 = D Grade `
+`40 to 50 = E Grade `
+`below 40 = F Grade ( means Fail ) `
  
 Sample Output:
 
